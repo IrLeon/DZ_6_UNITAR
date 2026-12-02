@@ -5,7 +5,6 @@ from app.calculator import yearly_cost, weekly_cost, monthly_cost
 from app.valitation import validate
 
 
-
 st.set_page_config(page_title='Калькулятор клубу', layout='wide')
 st.title('Калькулятор виручки гуртків дитячого клубу за викладачами')
 st.write("Це перший застосунок на Streamlit.")
