@@ -67,6 +67,8 @@ with tab_general:
 
 with tab_teacher:
     st.markdown(f"Викладач: {teacher}")
+    if sum(kids_counts) == 0:
+        st.warning('Оберіть кількість дітей хоча б в одній активності.')
     st.dataframe(teacher_subject.drop(columns=["викладач"]), hide_index=True )
     st.divider()
     st.markdown(f"Загальна вартість активностей викладача:  {teacher}")

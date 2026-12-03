@@ -1,0 +1,21 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.16, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\User\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: D:\IR\UNITAR 09.2026\Python_lessons\Lesson6\DZ_6_UNITAR
+plugins: platformdirs-4.13.5, anyio-4.15.1
+collecting ... collected 12 items
+
+tests/test_calculator.py::test_weekly_cost_and_rounding PASSED           [  8%]
+tests/test_calculator.py::test_yearly_cost PASSED                        [ 16%]
+tests/test_calculator.py::test_monthly_cost PASSED                       [ 25%]
+tests/test_calculator.py::test_total_cost_empty_list PASSED              [ 33%]
+tests/test_calculator.py::test_total_cost_multiple_activities PASSED     [ 41%]
+tests/test_calculator.py::test_weekly_cost_parametrized[0.0-1-0] PASSED  [ 50%]
+tests/test_calculator.py::test_weekly_cost_parametrized[120.5-2-241] PASSED [ 58%]
+tests/test_calculator.py::test_weekly_cost_parametrized[75.0-0-0] PASSED [ 66%]
+tests/test_validation.py::test_good_file PASSED                          [ 75%]
+tests/test_validation.py::test_semicolon_file PASSED                     [ 83%]
+tests/test_validation.py::test_missing_columns PASSED                    [ 91%]
+tests/test_validation.py::test_empty_table PASSED                        [100%]
+
+============================= 12 passed in 1.66s ==============================
