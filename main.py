@@ -27,5 +27,5 @@ def main():
 # 3. Друкуємо звіт    
     print(make_report(activities_from_file, total))
 
-
-main()
+if __name__ == "__main__":
+    main()
