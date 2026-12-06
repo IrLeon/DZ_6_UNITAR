@@ -5,7 +5,6 @@ from app.calculator import yearly_cost, weekly_cost, monthly_cost
 from app.valitation import validate
 
 
-
 st.set_page_config(page_title='Калькулятор клубу', layout='wide')
 st.title('Калькулятор виручки гуртків дитячого клубу за викладачами')
 st.write("Це перший застосунок на Streamlit.")
@@ -68,6 +67,8 @@ with tab_general:
 
 with tab_teacher:
     st.markdown(f"Викладач: {teacher}")
+    if sum(kids_counts) == 0:
+        st.warning('Оберіть кількість дітей хоча б в одній активності.')
     st.dataframe(teacher_subject.drop(columns=["викладач"]), hide_index=True )
     st.divider()
     st.markdown(f"Загальна вартість активностей викладача:  {teacher}")
