@@ -22,6 +22,3 @@ def make_report(activities: list[Activity], total_cost):
 
 
 
-
-if __name__ == "__main__":
-    make_report()

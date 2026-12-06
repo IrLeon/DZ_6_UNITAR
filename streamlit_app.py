@@ -2,12 +2,11 @@ import streamlit as st
 import pandas as pd
 from app.config import ACTIVITIES_FILE
 from app.calculator import yearly_cost, weekly_cost, monthly_cost
-from app.valitation import validate
+from app.validation import validate
 
 
 st.set_page_config(page_title='Калькулятор клубу', layout='wide')
 st.title('Калькулятор виручки гуртків дитячого клубу за викладачами')
-st.write("Це перший застосунок на Streamlit.")
 
 
 #sidebar
@@ -29,7 +28,7 @@ df_teacher_times = df.groupby('викладач')['днів_на_тиждень'
 
 st.sidebar.title('Калькулятор гуртків')
 teacher = st.sidebar.selectbox("**Викладач**", df_teacher_times.index)
-teacher_subject = (df[df['викладач'] == teacher])
+teacher_subject = (df[df['викладач'] == teacher]).copy()
 
 st.sidebar.markdown('**Предмети викладача**')
 kids_counts= []
